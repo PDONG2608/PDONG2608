@@ -7,7 +7,7 @@
 ## 📫 How to reach me:
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dong-nguyen-a29821265/" target="_blank">
+  <a href="https://www.linkedin.com/in/ph%C6%B0%C6%A1ng-%C4%91%C3%B4ng-nguy%E1%BB%85n-a29821265/" target="_blank">
     <img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/>
   </a>
   <a href="https://www.facebook.com/pdong2608" alt="Facebook">
